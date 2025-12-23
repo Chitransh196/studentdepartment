@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Department System</title>
+  <link rel="stylesheet" href="design.css">
+
+  <script>
+    if (localStorage.getItem("token")) {
+      window.location.href = "dashboard.html";
+    }
+  </script>
+</head>
+<body>
+
+  <div class="card large">
+    <h1>Student Department System</h1>
+    <p class="subtitle">Manage students and departments securely</p>
+
+    <div class="btn-group">
+      <a href="login.html" class="btn">Login</a>
+      <a href="signup.html" class="btn outline">Signup</a>
+    </div>
+  </div>
+
+</body>
+</html>

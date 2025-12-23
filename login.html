@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+  <div class="card small">
+    <h2>Login</h2>
+
+    <form onsubmit="login(event)">
+      <input
+        id="login_username"
+        type="text"
+        placeholder="Username"
+        required
+      >
+
+      <input
+        id="login_password"
+        type="password"
+        placeholder="Password"
+        required
+      >
+
+      <button class="btn full" type="submit">
+        Login
+      </button>
+    </form>
+
+    <p id="login_msg" class="msg"></p>
+
+    <p class="switch">
+      Don’t have an account?
+      <a href="signup.html">Signup</a>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
